@@ -17,5 +17,5 @@ evaluación registrada antes de entrenar.
 
 ## Contacto
 
-- LinkedIn: [pendiente]
-- Email: [pendiente]
+- LinkedIn: [linkedin.com/in/luis-alberto-palomino-obregón-7b4388398](https://www.linkedin.com/in/luis-alberto-palomino-obreg%C3%B3n-7b4388398/)
+- Email: [l.palomino.obr@gmail.com](mailto:l.palomino.obr@gmail.com)
