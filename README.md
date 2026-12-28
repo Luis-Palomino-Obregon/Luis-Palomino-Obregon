@@ -15,6 +15,12 @@ evaluación registrada antes de entrenar.
 | **Servicios** | FastAPI · Docker · GitHub Actions |
 | **Herramientas** | Git · pytest |
 
+## Proyectos
+
+| Proyecto | Qué es | Números |
+|---|---|---|
+| [ofertas](https://github.com/Luis-Palomino-Obregon/ofertas) | Pipeline de datos: 3 fuentes públicas → limpieza (pandas) → PostgreSQL 17 → SQL → panel en Power BI hecho por código (.pbip) | 491 ofertas · 47 habilidades · 874 pares oferta↔habilidad · [informe](https://github.com/Luis-Palomino-Obregon/ofertas/blob/main/INFORME.md) |
+
 ## Contacto
 
 - LinkedIn: [linkedin.com/in/luis-palomino-obregon](https://www.linkedin.com/in/luis-palomino-obregon/)
